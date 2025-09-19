@@ -1,0 +1,389 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>Sandip University Results</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet"/>
+  <style>
+    body { font-family: "Roboto", sans-serif; }
+  </style>
+</head>
+<body class="bg-[#f5f5f5]">
+  <!-- Header -->
+  <header class="bg-white border-b border-gray-200">
+    <div class="max-w-7xl mx-auto flex items-center justify-between px-4 py-3">
+      <div class="flex items-center space-x-2">
+        <img alt="Sandip University logo" class="w-10 h-10 object-contain"
+             src="https://storage.googleapis.com/a1aa/image/616e04d8-0e5d-475b-5aae-ebfa59b52c3e.jpg"/>
+        <div class="text-sm leading-none">
+          <p class="text-red-700 font-serif font-semibold text-lg leading-none">SANDIP</p>
+          <p class="text-red-700 font-serif font-semibold text-xs -mt-1 leading-none">UNIVERSITY</p>
+          <p class="text-[8px] font-sans font-normal text-black -mt-1 leading-none">NAAC Recognized</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main content -->
+  <main class="max-w-7xl mx-auto px-4 py-10">
+    <section class="bg-white shadow-md p-6 md:p-10 max-w-4xl mx-auto relative">
+      <h2 class="text-center font-extrabold text-xl md:text-2xl mb-4 
+                 relative after:block after:w-16 after:h-[2px] after:bg-red-600 after:mx-auto after:mt-1">
+        Results
+      </h2>
+      <div class="bg-red-600 text-white text-lg md:text-xl font-bold inline-block px-6 py-3 mb-6">
+        End Semester Examination- MAY 2025
+      </div>
+
+      <!-- Form -->
+      <form id="resultForm" class="border border-red-600 p-4 md:p-6 
+                    grid grid-cols-1 md:grid-cols-[auto_1fr] gap-y-4 gap-x-6 items-center">
+        <label for="prn" class="text-xs md:text-sm font-semibold text-gray-700 text-left">PRN:</label>
+        <input id="prn" name="prn" type="text"
+               class="border border-gray-300 rounded px-3 py-2 text-xs md:text-sm 
+                      focus:outline-none focus:ring-2 focus:ring-red-600"/>
+
+        <label for="dob" class="text-xs md:text-sm font-semibold text-gray-700 text-left">
+          Date Of Birth<br/><span>dd-mm-yyyy:</span>
+        </label>
+        <div class="relative">
+          <input id="dob" name="dob" type="date"
+                 class="border border-gray-300 rounded px-3 py-2 pr-10 text-xs md:text-sm 
+                        focus:outline-none focus:ring-2 focus:ring-red-600 w-full"/>
+        </div>
+
+        <div></div>
+        <button id="submitBtn" type="submit"
+                class="bg-red-600 text-white text-xs md:text-sm font-semibold rounded px-6 py-2 
+                       w-full md:w-auto">
+          Submit
+        </button>
+      </form>
+
+      <!-- Error message -->
+      <div id="errorMessage" class="hidden text-red-600 font-bold mt-4 text-center"></div>
+
+      <!-- Result section -->
+      <div id="resultSection" class="mt-8 hidden"></div>
+    </section>
+  </main>
+
+  <!-- Vertical Enquire Now bar -->
+  <a aria-label="Enquire Now vertical bar" class="fixed right-0 top-1/2 -translate-y-1/2 bg-black text-white text-xs font-semibold tracking-widest w-8 h-32 flex flex-col justify-center items-center cursor-pointer" href="#" style="writing-mode: vertical-rl; text-orientation: mixed;">
+   <span class="mb-2">
+    ENQUIRE NOW
+   </span>
+   <span class="border-t border-yellow-400 w-6">
+   </span>
+   <span class="mt-2">
+    ADMISSIONS 2025-26
+   </span>
+  </a>
+
+  <!-- Orange bar above footer -->
+  <div class="bg-[#e67e22] text-white text-xs font-semibold px-4 py-1">
+   <div class="max-w-7xl mx-auto flex justify-center md:justify-start gap-1">
+    <span>
+     Enquire Now
+    </span>
+    <span>
+     |
+    </span>
+    <span>
+     Call Now
+    </span>
+   </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-[#2d2d2d] text-white text-xs md:text-sm px-6 py-10 max-w-7xl mx-auto">
+   <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto border-b border-yellow-400 pb-8">
+    <div>
+     <h3 class="font-semibold mb-2">
+      QUICK INFO
+     </h3>
+     <div class="border-b border-yellow-400 w-12 mb-3">
+     </div>
+     <ul class="space-y-1 list-disc list-inside text-gray-300">
+      <li>
+       UGC Notices
+      </li>
+      <li>
+       Events
+      </li>
+      <li>
+       Approvals
+      </li>
+      <li>
+       Institutional Membership
+      </li>
+      <li>
+       UGC Gallery
+      </li>
+      <li>
+       Testimonials
+      </li>
+     </ul>
+    </div>
+    <div>
+     <h3 class="font-semibold mb-2">
+      USEFUL LINKS
+     </h3>
+     <div class="border-b border-yellow-400 w-12 mb-3">
+     </div>
+     <ul class="space-y-1 list-disc list-inside text-gray-300">
+      <li>
+       National Fee Structure
+      </li>
+      <li>
+       Scholarship
+      </li>
+      <li>
+       Academic Council
+      </li>
+      <li>
+       Career
+      </li>
+      <li>
+       Student Council Handbook
+      </li>
+      <li>
+       ERP
+      </li>
+      <li>
+       IPR/ Patents
+      </li>
+     </ul>
+    </div>
+    <div>
+     <h3 class="font-semibold mb-2">
+      INFO LINKS
+     </h3>
+     <div class="border-b border-yellow-400 w-12 mb-3">
+     </div>
+     <ul class="space-y-1 list-disc list-inside text-gray-300 mb-6">
+      <li>
+       Alumni
+      </li>
+      <li>
+       NSS
+      </li>
+      <li>
+       NEP
+      </li>
+      <li>
+       Committees
+      </li>
+      <li>
+       Ombuds Person
+      </li>
+      <li>
+       Statutory Declaration Under Section 4(1)(b) of the RTI Act 2005
+            (RTI)
+      </li>
+     </ul>
+     <h3 class="font-semibold mb-2">
+      CONTACT US
+     </h3>
+     <div class="border-b border-yellow-400 w-12 mb-3">
+     </div>
+     <ul class="space-y-2 text-gray-300">
+      <li class="flex items-center gap-2">
+       <i class="fas fa-user-alt">
+       </i>
+       <span>
+        Trimbak Road Nashik, Maharashtra, India.
+       </span>
+      </li>
+      <li class="flex items-center gap-2">
+       <i class="fas fa-envelope">
+       </i>
+       <span>
+        info@sandipuniversity.edu.in
+       </span>
+      </li>
+      <li class="flex items-center gap-2">
+       <i class="fas fa-phone-alt">
+       </i>
+       <span>
+        1800-212-2714
+       </span>
+      </li>
+      <li class="flex items-center gap-2">
+       <i class="fas fa-mobile-alt">
+       </i>
+       <span>
+        +91 9545453092
+       </span>
+      </li>
+     </ul>
+     <div class="flex gap-3 mt-4 text-gray-300 text-base">
+      <a aria-label="Facebook" class="hover:text-white" href="#">
+       <i class="fab fa-facebook-f">
+       </i>
+      </a>
+      <a aria-label="LinkedIn" class="hover:text-white" href="#">
+       <i class="fab fa-linkedin-in">
+       </i>
+      </a>
+      <a aria-label="Instagram" class="hover:text-white" href="#">
+       <i class="fab fa-instagram">
+       </i>
+      </a>
+      <a aria-label="YouTube" class="hover:text-white" href="#">
+       <i class="fab fa-youtube">
+       </i>
+      </a>
+      <a aria-label="Email" class="hover:text-white" href="#">
+       <i class="fas fa-envelope">
+       </i>
+      </a>
+      <a aria-label="Close" class="hover:text-white" href="#">
+       <i class="fas fa-times">
+       </i>
+      </a>
+     </div>
+    </div>
+   </div>
+   <div class="flex flex-col md:flex-row justify-between items-center text-gray-400 text-xs mt-6 max-w-6xl mx-auto">
+    <p class="mb-2 md:mb-0">
+     © 2025-26 Sandip
+     <strong>
+      University
+     </strong>
+     - All rights reserved.
+    </p>
+    <div class="flex gap-4">
+     <a class="hover:text-white" href="#">
+      Privacy Policy
+     </a>
+     <span>
+      |
+     </span>
+     <a class="font-semibold hover:text-white" href="#">
+      Terms and Conditions
+     </a>
+    </div>
+   </div>
+  </footer>
+
+  <!-- Script -->
+  <script>
+    (function () {
+      const dobInput = document.getElementById('dob');
+      const dobIcon = document.getElementById('dobPickerIcon');
+      const form = document.getElementById('resultForm');
+      const errorMessage = document.getElementById('errorMessage');
+      const resultSection = document.getElementById('resultSection');
+
+      // Open date picker on calendar icon click
+      if (dobIcon && dobInput) {
+        dobIcon.addEventListener('click', function () {
+          if (typeof dobInput.showPicker === 'function') {
+            try { dobInput.showPicker(); return; } catch (e) {}
+          }
+          dobInput.focus();
+          dobInput.click();
+        });
+      }
+
+      // Handle form submission
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const prn = document.getElementById('prn').value.trim();
+        const dob = document.getElementById('dob').value;
+
+        if (prn === '240105181031' && dob === '09-07-2006') {
+          errorMessage.classList.add('hidden');
+          resultSection.classList.remove('hidden');
+
+          // Insert full table
+          resultSection.innerHTML = `
+            <div class="max-w-7xl mx-auto p-2">
+              <div class="border border-gray-300">
+                <header class="flex flex-col sm:flex-row items-center justify-center border-b border-gray-300 p-2">
+                  <img alt="Black and white circular lion logo" class="w-14 h-14" 
+                       src="https://storage.googleapis.com/a1aa/image/30bc250d-e425-4554-5b64-dde85c786abd.jpg"/>
+                  <div class="text-center sm:text-left sm:ml-4">
+                    <h1 class="font-extrabold text-xl sm:text-2xl leading-none">Sandip University</h1>
+                    <p class="text-xs sm:text-sm">Mahiravani, Trimbak Road, Nashik – 422 213</p>
+                    <p class="text-xs sm:text-sm">Website- www.sandipuniversity.edu.in</p>
+                  </div>
+                </header>
+                <div class="bg-gray-100 border-b border-gray-300 text-center py-1">
+                  <span class="font-bold text-sm sm:text-base">END SEMESTER EXAMINATIONS- MAY 2025</span>
+                  <div class="text-red-600 font-bold text-sm sm:text-base">RESULT</div>
+                </div>
+                <table class="w-full border-collapse border border-gray-600 text-xs sm:text-sm">
+                  <tbody>
+                    <tr><td class="border border-gray-600 font-bold px-2 py-1 w-[15%]">PRN :</td>
+                        <td class="border border-gray-600 px-2 py-1">240105181031</td></tr>
+                    <tr><td class="border border-gray-600 font-bold px-2 py-1">Student's Name :</td>
+                        <td class="border border-gray-600 px-2 py-1">DATLA SAMPAT KUMAR</td></tr>
+                    <tr><td class="border border-gray-600 font-bold px-2 py-1">Degree & Branch :</td>
+                        <td class="border border-gray-600 px-2 py-1">B.Tech CSE Specialisation in Cyber Security and Forensic</td></tr>
+                  </tbody>
+                </table>
+
+                <!-- Subject table -->
+                <table class="w-full border-collapse border border-gray-600 text-xs sm:text-sm">
+                  <thead>
+                    <tr>
+                      <th class="border border-gray-600 font-bold px-2 py-1">Sem</th>
+                      <th class="border border-gray-600 font-bold px-2 py-1">Course Code</th>
+                      <th class="border border-gray-600 font-bold px-2 py-1">Course Name</th>
+                      <th class="border border-gray-600 font-bold px-2 py-1">Grade</th>
+                      <th class="border border-gray-600 font-bold px-2 py-1">Reval Grade</th>
+                      <th class="border border-gray-600 font-bold px-2 py-1">Result</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td class="border border-gray-600 px-2 py-1 text-center">1</td><td class="border border-gray-600 px-2 py-1">NYBS102</td><td class="border border-gray-600 px-2 py-1">ENGINEERING CHEMISTRY (BSC)</td><td class="border border-gray-600 px-2 py-1 text-center">U</td><td class="border border-gray-600 px-2 py-1 text-center">-</td><td class="border border-gray-600 px-2 py-1">Reappear/Absent</td></tr>
+                    <tr><td class="border border-gray-600 px-2 py-1 text-center">1</td><td class="border border-gray-600 px-2 py-1">NYES101</td><td class="border border-gray-600 px-2 py-1">FUNDAMENTAL OF MECHANICAL ENGINEERING (ESC)</td><td class="border border-gray-600 px-2 py-1 text-center">U</td><td class="border border-gray-600 px-2 py-1 text-center">-</td><td class="border border-gray-600 px-2 py-1">Reappear/Absent</td></tr>
+                    <tr><td class="border border-gray-600 px-2 py-1 text-center">2</td><td class="border border-gray-600 px-2 py-1">NYBS203</td><td class="border border-gray-600 px-2 py-1">ENGINEERING MATHEMATICS II (BSC)</td><td class="border border-gray-600 px-2 py-1 text-center">U</td><td class="border border-gray-600 px-2 py-1 text-center">-</td><td class="border border-gray-600 px-2 py-1">Reappear/Absent</td></tr>
+                    <tr><td class="border border-gray-600 px-2 py-1 text-center">2</td><td class="border border-gray-600 px-2 py-1">NYBS101</td><td class="border border-gray-600 px-2 py-1">ENGINEERING PHYSICS (BSC)</td><td class="border border-gray-600 px-2 py-1 text-center">U</td><td class="border border-gray-600 px-2 py-1 text-center">-</td><td class="border border-gray-600 px-2 py-1">Reappear/Absent</td></tr>
+                    <tr><td class="border border-gray-600 px-2 py-1 text-center">2</td><td class="border border-gray-600 px-2 py-1">NYES102</td><td class="border border-gray-600 px-2 py-1">BASIC ELECTRICAL AND ELECTRONICS ENGINEERING (ESC)</td><td class="border border-gray-600 px-2 py-1 text-center">A</td><td class="border border-gray-600 px-2 py-1 text-center">-</td><td class="border border-gray-600 px-2 py-1">Very Good</td></tr>
+                    <tr><td class="border border-gray-600 px-2 py-1 text-center">2</td><td class="border border-gray-600 px-2 py-1">NYES103</td><td class="border border-gray-600 px-2 py-1">ENGINEERING GRAPHICS (ESC)</td><td class="border border-gray-600 px-2 py-1 text-center">B+</td><td class="border border-gray-600 px-2 py-1 text-center">-</td><td class="border border-gray-600 px-2 py-1">Good</td></tr>
+                    <tr><td class="border border-gray-600 px-2 py-1 text-center">2</td><td class="border border-gray-600 px-2 py-1">NYETV01</td><td class="border border-gray-600 px-2 py-1">ENVIRONMENTAL SCIENCE (VSEC)</td><td class="border border-gray-600 px-2 py-1 text-center">A+</td><td class="border border-gray-600 px-2 py-1 text-center">-</td><td class="border border-gray-600 px-2 py-1">Excellent</td></tr>
+                    <tr><td class="border border-gray-600 px-2 py-1 text-center">2</td><td class="border border-gray-600 px-2 py-1">NYCS201</td><td class="border border-gray-600 px-2 py-1">PROGRAMMING FOR PROBLEM SOLVING (PCC)</td><td class="border border-gray-600 px-2 py-1 text-center">B+</td><td class="border border-gray-600 px-2 py-1 text-center">-</td><td class="border border-gray-600 px-2 py-1">Good</td></tr>
+                    <tr><td class="border border-gray-600 px-2 py-1 text-center">2</td><td class="border border-gray-600 px-2 py-1">NYBS111</td><td class="border border-gray-600 px-2 py-1">ENGINEERING PHYSICS LABORATORY(BSC)</td><td class="border border-gray-600 px-2 py-1 text-center">B+</td><td class="border border-gray-600 px-2 py-1 text-center">-</td><td class="border border-gray-600 px-2 py-1">Good</td></tr>
+                    <tr><td class="border border-gray-600 px-2 py-1 text-center">2</td><td class="border border-gray-600 px-2 py-1">NYES112</td><td class="border border-gray-600 px-2 py-1">BASIC ELECTRICAL AND ELECTRONICS ENGINEERING LABORATORY (ESC)</td><td class="border border-gray-600 px-2 py-1 text-center">A</td><td class="border border-gray-600 px-2 py-1 text-center">-</td><td class="border border-gray-600 px-2 py-1">Very Good</td></tr>
+                    <tr><td class="border border-gray-600 px-2 py-1 text-center">2</td><td class="border border-gray-600 px-2 py-1">NYES113</td><td class="border border-gray-600 px-2 py-1">ENGINEERING GRAPHICS LABORATORY(ESC)</td><td class="border border-gray-600 px-2 py-1 text-center">B</td><td class="border border-gray-600 px-2 py-1 text-center">-</td><td class="border border-gray-600 px-2 py-1">Above Average</td></tr>
+                    <tr><td class="border border-gray-600 px-2 py-1 text-center">2</td><td class="border border-gray-600 px-2 py-1">NYETI01</td><td class="border border-gray-600 px-2 py-1">INDIAN KNOWLEDGE SYSTEM: TRADITION TECHNOLOGY(IKS)</td><td class="border border-gray-600 px-2 py-1 text-center">B</td><td class="border border-gray-600 px-2 py-1 text-center">-</td><td class="border border-gray-600 px-2 py-1">Above Average</td></tr>
+                    <tr><td class="border border-gray-600 px-2 py-1 text-center">2</td><td class="border border-gray-600 px-2 py-1">NYETC02</td><td class="border border-gray-600 px-2 py-1">STUDENTS SKILL DEVELOPMENT - PHYSICAL EDUCATION (CC)</td><td class="border border-gray-600 px-2 py-1 text-center">B+</td><td class="border border-gray-600 px-2 py-1 text-center">-</td><td class="border border-gray-600 px-2 py-1">Good</td></tr>
+                  </tbody>
+                </table>
+
+                <div class="border border-t-0 border-gray-600 px-2 py-1 text-sm font-semibold">
+                  SEM: <span class="font-bold">2</span>, GPA: <span class="font-bold">0</span>
+                </div>
+                <div class="flex justify-center my-4">
+                  <button class="bg-red-600 hover:bg-red-700 text-white font-semibold py-2 px-10 rounded-md" type="button">
+                    Download
+                  </button>
+                </div>
+              </div>
+            </div>
+          `;
+        } else {
+          resultSection.classList.add('hidden');
+          errorMessage.textContent = "Enter the correct credentials";
+          errorMessage.classList.remove('hidden');
+        }
+      });
+    })();
+  </script>
+  <!-- Floating icons bottom right -->
+  <div class="fixed bottom-6 right-6 flex flex-col space-y-4">
+   <button aria-label="Chat with support" class="bg-[#B33A3A] w-12 h-12 rounded-full flex items-center justify-center shadow-lg">
+    <img alt="Red circular button with lion icon in white" class="w-6 h-6" height="24" src="Images/lion.png" width="24"/>
+   </button>
+   <a aria-label="WhatsApp contact" class="bg-green-600 w-12 h-12 rounded-full flex justify-center items-center text-white text-xl shadow-lg hover:bg-green-700 transition" href="#">
+    <i class="fab fa-whatsapp">
+    </i>
+   </a>
+  </div>
+</body>
+</html>
